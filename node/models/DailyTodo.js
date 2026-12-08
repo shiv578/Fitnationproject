@@ -18,7 +18,6 @@ const TodoItemSchema = new mongoose.Schema({
     
 });
 
-
 const DailyTodoSchema = new mongoose.Schema(
   {
     userId: {
