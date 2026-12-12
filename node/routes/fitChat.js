@@ -7,7 +7,7 @@ const axios = require("axios");
  
     
  
-
+ 
   
 router.post("/ask", async (req, res) => {
   try {
