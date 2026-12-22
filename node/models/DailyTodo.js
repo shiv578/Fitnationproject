@@ -10,7 +10,7 @@ const TodoItemSchema = new mongoose.Schema({
     
     default: false 
       }
-    
+    // 
 });
 const DailyTodoSchema = new mongoose.Schema(
   {
